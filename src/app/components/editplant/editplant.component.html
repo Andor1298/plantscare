@@ -1,0 +1,19 @@
+<h1>Plants Management</h1>
+
+<div class="form-floating mb-3">
+  <input type="text" [(ngModel)]="plant.name" class="form-control" id="floatingInput" placeholder="Plants name">
+  <label for="floatingInput">Plants name</label>
+</div>
+
+<div class="form-floating mb-3">
+  <input type="text" [(ngModel)]="plant.species" class="form-control" id="floatingInput" placeholder="Plants species">
+  <label for="floatingInput">Plants species</label>
+</div>
+<div class="form-floating mb-3">
+  <input type="number" [(ngModel)]="plant.water_interval_days" class="form-control" id="floatingInput" placeholder="Watering interval days">
+  <label for="floatingInput">Watering interval days</label>
+</div>
+
+<button class="btn btn-primary" (click)="savePlant()">Edit plant</button>
+<button class="btn btn-secondary" routerLink="/plants">Back to plants list</button>
+

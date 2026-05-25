@@ -1,0 +1,17 @@
+<h1>Waterings Management</h1>
+
+<select class="form-select" aria-label="Default select example" [ngModel]="selectedPlant" (change)="loadWateringData()" *ngFor="let plant of plants">
+    <option [value]="plant">{{plant.name}}</option>
+</select>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Watering date</th>
+            <th>Water amount</th>
+            <th>Notes</th>
+            <th>Operations</th>
+        </tr>
+    </thead>
+</table>

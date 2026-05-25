@@ -1,0 +1,29 @@
+<h1>Plants Management</h1>
+
+<h3>Plants list</h3>
+
+<button class="btn btn-primary" routerLink="/newplant">New plant</button>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Species</th>
+            <th>Watering interval</th>
+            <th>Operations</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let plant of plants; index as i">
+            <td>{{i+1}}</td>
+            <td>{{plant.name}}</td>
+            <td>{{plant.species}}</td>
+            <td>{{plant.water_interval_days}}</td>
+            <td>
+                <button class="btn btn-warning">Edit</button>
+                <button class="btn btn-danger" (click)="deletePlant(plant.id!)">Delete</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
